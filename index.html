@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Kumar — Developer & Content Creator</title>
+  <meta name="description" content="Rohit Kumar — Full-Stack Developer & Content Creator. Building scalable web apps, crafting premium digital experiences, and sharing the journey on Instagram." />
+  <meta property="og:title" content="Rohit Kumar — Developer & Content Creator" />
+  <meta property="og:description" content="Full-Stack Developer crafting production-grade web applications and creative content." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════ PRELOADER ═══════════ -->
+  <div id="preloader" aria-hidden="true">
+    <img src="logo.png" alt="" class="loader-logo" />
+    <span class="loader-text">LOADING</span>
+  </div>
+
+  <!-- ═══════════ GRAIN OVERLAY ═══════════ -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ═══════════ CURSOR GLOW ═══════════ -->
+  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <header id="navbar" class="navbar" role="banner">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Home">
+        <img src="logo.png" alt="Rohit Kumar" class="logo-img" />
+      </a>
+      <nav role="navigation" aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#cohort" class="nav-link active" data-section="cohort">Showreel</a></li>
+          <li><a href="#hero" class="nav-link" data-section="hero">Home</a></li>
+          <li><a href="#whyme" class="nav-link" data-section="whyme">Why Me</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#reviews" class="nav-link" data-section="reviews">Reviews</a></li>
+          <li><a href="#instagram" class="nav-link" data-section="instagram">Instagram</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#join" class="btn btn-primary nav-cta">Join Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+<!-- ═══════════ COHORT ═══════════ -->
+    <section id="cohort" class="cohort section">
+      <div class="cohort-bg-container">
+        <div class="cohort-gradient-base"></div>
+        <!-- <div class="cohort-motion-streaks">
+          <div class="cohort-streak"></div>
+          <div class="cohort-streak"></div>
+          <div class="cohort-streak"></div>
+          <div class="cohort-streak"></div>
+          <div class="cohort-streak"></div>
+          <div class="cohort-streak"></div>
+        </div> -->
+        <div class="cohort-particles" id="cohort-particles"></div>
+        <div class="cohort-mountains"></div>
+      </div>
+      <div class="container cohort-content relative-z">
+        <div class="cohort-badge reveal">
+          <div class="cohort-badge-dot"></div>
+          <span class="cohort-badge-text">DiscoveringRohit</span>
+        </div>
+        <div class="cohort-typography-section reveal">
+          <p class="cohort-subtitle">Not just a Freelance </p>
+          <h2 class="cohort-headline">I Shape Stories</h2>
+        </div>
+        <div class="cohort-cards-scroller reveal">
+          <div class="cohort-cards-container">
+            <div class="cohort-cards-group">
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="marrage.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 1: Cinematic Editing Workspace</span> -->
+                </div>
+              </a>
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="reel1.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 2: Brain on Grid</span> -->
+                </div>
+              </a>
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="reel2.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 3: Smartphone Product Shot</span> -->
+                </div>
+              </a>
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="reel3.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 4: Silhouette with Glowing Brain</span> -->
+                </div>
+              </a>
+            </div>
+            <div class="cohort-cards-group" aria-hidden="true">
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="CHAI-LINK_FINAL.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 1: Cinematic Editing Workspace</span> -->
+                </div>
+              </a>
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="marrage.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 2: Brain on Grid</span> -->
+                </div>
+              </a>
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="reel1.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 3: Smartphone Product Shot</span> -->
+                </div>
+              </a>
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="reel2.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 4: Silhouette with Glowing Brain</span> -->
+                </div>
+              </a>
+            </div>
+            <div class="cohort-cards-group" aria-hidden="true">
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="reel3.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 1: Cinematic Editing Workspace</span> -->
+                </div>
+              </a>
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="CHAI-LINK_FINAL.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 2: Brain on Grid</span> -->
+                </div>
+              </a>
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="marrage.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 3: Smartphone Product Shot</span> -->
+                </div>
+              </a>
+              <a href="#" class="cohort-media-card">
+                <div class="cohort-card-image">
+                  <video playsinline autoplay loop muted class="cohort-card-video">
+                    <source src="reel1.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="cohort-card-overlay">
+                  <!-- <span class="cohort-video-text">Card 4: Silhouette with Glowing Brain</span> -->
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <p class="cohort-description reveal">
+          Freelance video editor specializing in cinematic storytelling, fast-paced reels and professional long-form edits across all content formats.
+        </p> 
+      </div>
+    </section>
+
+
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section id="hero" class="hero section">
+      <div class="hero-bg">
+        <div class="hero-gradient"></div>
+        <div class="hero-rings">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+        </div>
+      </div>
+      
+      <div class="container hero-content">
+        <h1 class="hero-title reveal">
+          Crafting Visual Stories & Digital Experiences
+        </h1>
+        <p class="hero-subtitle reveal">
+         Growing as a creator while helping others edit better, stay consistent and build their unique style
+        </p>
+        
+        <div class="hero-center-stage reveal" style="transition-delay: 0.2s;">
+          <div class="hero-portrait-wrapper">
+            <img src="rohit_photo1.png" alt="Rohit" class="hero-portrait"  class="remove-bg" />
+          </div>
+          
+          <!-- Social Cards -->
+          <a href="https://www.youtube.com/@discoveringrohit" target="_blank" class="social-card-float card-tl">
+            <img src="rohit_photo1.png" alt="Profile" class="card-profile-pic" />
+            <div class="social-icon">
+              <!-- YouTube SVG -->
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </div>
+            <span>YouTube</span>
+          </a>
+          
+          <a href="https://www.instagram.com/discoveringrohit/" target="_blank" class="social-card-float card-tr">
+            <img src="rohit_photo1.png" alt="Profile" class="card-profile-pic" />
+            <div class="social-icon">
+              <!-- Instagram SVG -->
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </div>
+            <span>Instagram</span>
+          </a>
+
+          <a href="https://github.com/DiscoveringRohit" target="_blank" class="social-card-float card-bl">
+            <img src="rohit_photo1.png" alt="Profile" class="card-profile-pic" />
+            <div class="social-icon">
+              <!-- GitHub SVG -->
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <span>GitHub</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/rohit-kumar-604884333/" target="_blank" class="social-card-float card-br">
+            <img src="rohit_photo1.png" alt="Profile" class="card-profile-pic" />
+            <div class="social-icon">
+              <!-- LinkedIn SVG -->
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+
+        <div class="hero-cta reveal" style="margin-top: 40px; transition-delay: 0.4s;">
+          <a href="#join" class="btn-neon">Join now</a>
+        </div>
+      </div>
+      
+      
+    </section>
+     
+
+    <!-- ═══════════ WHY ME ═══════════ -->
+    <section id="whyme" class="about section">
+      <div class="bg-watermark" aria-hidden="true">WHY??</div>
+      <div class="container">
+        <div class="section-label reveal1">Why Me</div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h2 class="section-heading reveal" style="text-align: left;">A passionate developer who turns ideas into <span class="text-highlight">reality</span>.</h2>
+            <p>
+              I'm Rohit Kumar — a Full-Stack Developer and Content Creator from India. I specialize in building clean, performant web applications using modern technologies. Beyond code, I create engaging content documenting my dev journey, tutorials, and tech insights.
+            </p>
+            <p>
+              My mission is simple: build software that solves real problems and inspire others to start their own development journey.
+            </p>
+          </div>
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <span class="stat-number" data-target="12">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="10">0</span><span class="stat-suffix">K+</span>
+              <span class="stat-label">Community</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="2">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SKILLS ═══════════ -->
+    <section id="skills" class="skills section">
+      <div class="bg-watermark" aria-hidden="true">CODE</div>
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-label reveal">What I Do</div>
+        <h2 class="section-heading reveal">Technologies & <span class="text-highlight">Expertise</span></h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">⚡</div>
+            <h4>Frontend</h4>
+            <p>React, HTML, CSS, JavaScript</p>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🔧</div>
+            <h4>Backend</h4>
+            <p>Python, Django, Java</p>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🗄️</div>
+            <h4>Languages</h4>
+            <p>Java, Python, JavaScript</p>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🛠️</div>
+            <h4>Tools</h4>
+            <p>Git, GitHub, VS Code</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ WHY SKILLS ═══════════ -->
+    <section id="whyskills" class="whyskills section">
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="ws-faded-title" aria-hidden="true">WHY SKILLS?</div>
+
+      <div class="container ws-container">
+        <!-- Flow Diagram: Skill → 3 paths → Money -->
+        <div class="ws-flow reveal">
+          <!-- SVG connector lines behind everything -->
+          <svg class="ws-flow-svg" viewBox="0 0 1000 200" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <!-- Left node → 3 middle nodes (branching) -->
+            <path d="M160,100 C260,100 300,40 400,40" stroke="rgba(255,255,255,.07)" stroke-width="1" class="ws-line"/>
+            <path d="M160,100 C260,100 300,100 400,100" stroke="rgba(255,255,255,.07)" stroke-width="1" class="ws-line"/>
+            <path d="M160,100 C260,100 300,160 400,160" stroke="rgba(255,255,255,.07)" stroke-width="1" class="ws-line"/>
+            <!-- 3 middle nodes → Right node (converging) -->
+            <path d="M600,40 C700,40 740,100 840,100" stroke="rgba(255,255,255,.07)" stroke-width="1" class="ws-line"/>
+            <path d="M600,100 C700,100 740,100 840,100" stroke="rgba(255,255,255,.07)" stroke-width="1" class="ws-line"/>
+            <path d="M600,160 C700,160 740,100 840,100" stroke="rgba(255,255,255,.07)" stroke-width="1" class="ws-line"/>
+            <!-- Node dots -->
+            <circle cx="160" cy="100" r="3" fill="rgba(255,255,255,.15)"/>
+            <circle cx="400" cy="40"  r="2.5" fill="rgba(255,255,255,.12)"/>
+            <circle cx="400" cy="100" r="2.5" fill="rgba(255,255,255,.12)"/>
+            <circle cx="400" cy="160" r="2.5" fill="rgba(255,255,255,.12)"/>
+            <circle cx="600" cy="40"  r="2.5" fill="rgba(255,255,255,.12)"/>
+            <circle cx="600" cy="100" r="2.5" fill="rgba(255,255,255,.12)"/>
+            <circle cx="600" cy="160" r="2.5" fill="rgba(255,255,255,.12)"/>
+            <circle cx="840" cy="100" r="3.5" fill="rgba(255,255,255,.3)"/>
+            <!-- Animated dots flowing left→right: top path -->
+            <circle r="3" fill="#ffffff" filter="url(#glow)" opacity=".7">
+              <animateMotion dur="3s" repeatCount="indefinite" path="M160,100 C260,100 300,40 400,40 L600,40 C700,40 740,100 840,100"/>
+            </circle>
+            <!-- middle path -->
+            <circle r="2.5" fill="#ffffff" filter="url(#glow)" opacity=".5">
+              <animateMotion dur="3s" repeatCount="indefinite" path="M160,100 C260,100 300,100 400,100 L600,100 C700,100 740,100 840,100"/>
+            </circle>
+            <!-- bottom path -->
+            <circle r="3" fill="#ffffff" filter="url(#glow)" opacity=".7">
+              <animateMotion dur="3s" repeatCount="indefinite" path="M160,100 C260,100 300,160 400,160 L600,160 C700,160 740,100 840,100"/>
+            </circle>
+          </svg>
+
+          <!-- Labels positioned over SVG -->
+          <div class="ws-flow-node ws-flow-start">
+            <span class="ws-label-main">Learn the</span>
+            <span class="ws-label-italic">Skill</span>
+          </div>
+
+          <div class="ws-flow-middle">
+            <div class="ws-flow-path">Freelance</div>
+            <div class="ws-flow-path">Get a Placement</div>
+            <div class="ws-flow-path">Grow on Social Media</div>
+          </div>
+
+          <div class="ws-flow-node ws-flow-end">
+            <span class="ws-label-main">Make</span>
+            <span class="ws-label-italic ws-accent-text">Money</span>
+          </div>
+        </div>
+
+        <!-- Glassmorphism CTA Card -->
+        <div class="ws-card reveal">
+          <h3 class="ws-card-heading">We turn ideas into  <span class="ws-em">reality</span></h3>
+          <a href="#contact" class="ws-btn">
+            <span>Get Started</span>
+          </a>
+          <p class="ws-card-desc">
+           Master coding and cinematic editing, create futuristic projects, grow your personal brand and turn your digital skills into real impact and income.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PROJECTS ═══════════ -->
+    <section id="projects" class="timeline-section section">
+      <div class="bg-watermark" aria-hidden="true">WORK</div>
+      <div class="container">
+        <div class="section-label reveal">Selected Work</div>
+        <h2 class="section-heading reveal">Featured <span class="text-highlight">Projects</span></h2>
+
+        <div class="timeline-container">
+            <div class="timeline-center-line"></div>
+
+            <!-- Project 1 (Left) -->
+            <div class="timeline-item left item-1 project-item-anim">
+                <div class="content-wrapper">
+                    <div class="project-item">
+                        <div class="cloud-frame">
+                            <div class="cloud-shape">
+                                <div class="cloud-content">🛡️</div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-number">01</div>
+                            <h3 class="project-title">Raksha — Women Safety App</h3>
+                            <p class="project-description">Women safety web application with SOS alerts, voice trigger detection, emergency contacts and safe route navigation.</p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">Django</span>
+                                <span class="tech-tag">Python</span>
+                            </div>
+                            <a href="https://github.com/DiscoveringRohit/Raksha" target="_blank" class="github-link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+                <svg class="curve-connector" viewBox="0 0 100 50" preserveAspectRatio="none">
+                    <path d="M 0 25 C 25 -10, 75 60, 100 25" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"></path>
+                </svg>
+                <div class="timeline-pill pill-1">01<br>RAKSHA</div>
+            </div>
+
+            <!-- Project 2 (Right) -->
+            <div class="timeline-item right item-2 project-item-anim">
+                <div class="timeline-pill pill-2">02<br>APNI DUKAN</div>
+                <svg class="curve-connector" viewBox="0 0 100 50" preserveAspectRatio="none">
+                    <path d="M 0 25 C 25 -10, 75 60, 100 25" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"></path>
+                </svg>
+                <div class="content-wrapper">
+                    <div class="project-item">
+                        <div class="cloud-frame">
+                            <div class="cloud-shape">
+                                <div class="cloud-content">💼</div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-number">02</div>
+                            <h3 class="project-title">Apni Dukan</h3>
+                            <p class="project-description">Full-stack ecommerce platform with cart system, authentication and payment integration.</p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Node</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Express</span>
+                            </div>
+                            <a href="https://github.com/DiscoveringRohit/apni-dukan" target="_blank" class="github-link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 (Left) -->
+            <div class="timeline-item left item-3 project-item-anim">
+                <div class="content-wrapper">
+                    <div class="project-item">
+                        <div class="cloud-frame">
+                            <div class="cloud-shape">
+                                <div class="cloud-content">📚</div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-number">03</div>
+                            <h3 class="project-title">DSA by GDG</h3>
+                            <p class="project-description">Structured DSA repository covering arrays, trees, graphs, recursion and dynamic programming problems.</p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Algorithms</span>
+                            </div>
+                            <a href="https://github.com/DiscoveringRohit/DSA-by_gdg-" target="_blank" class="github-link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+                <svg class="curve-connector" viewBox="0 0 100 50" preserveAspectRatio="none">
+                    <path d="M 0 25 C 25 -10, 75 60, 100 25" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"></path>
+                </svg>
+                <div class="timeline-pill pill-3">03<br>DSA</div>
+            </div>
+
+            <!-- Project 4 (Right) -->
+            <div class="timeline-item right item-4 project-item-anim">
+                <div class="timeline-pill pill-4">04<br>PORTFOLIO</div>
+                <svg class="curve-connector" viewBox="0 0 100 50" preserveAspectRatio="none">
+                    <path d="M 0 25 C 25 -10, 75 60, 100 25" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"></path>
+                </svg>
+                <div class="content-wrapper">
+                    <div class="project-item">
+                        <div class="cloud-frame">
+                            <div class="cloud-shape">
+                                <div class="cloud-content">🎨</div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-number">04</div>
+                            <h3 class="project-title">Portfolio Website</h3>
+                            <p class="project-description">Personal portfolio built with modern UI, smooth animations and clean layout.</p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <a href="https://github.com/DiscoveringRohit/My-portfolio" target="_blank" class="github-link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 (Left) -->
+            <div class="timeline-item left item-5 project-item-anim">
+                <div class="content-wrapper">
+                    <div class="project-item">
+                        <div class="cloud-frame">
+                            <div class="cloud-shape">
+                                <div class="cloud-content">🏛️</div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-number">05</div>
+                            <h3 class="project-title">OdishaExplorerHub</h3>
+                            <p class="project-description">Hackathon project to explore Odisha tourism, heritage and culture interactively.</p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Hackathon</span>
+                                <span class="tech-tag">JS</span>
+                            </div>
+                            <a href="https://github.com/DiscoveringRohit/OdishaExplorerHub" target="_blank" class="github-link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+                <svg class="curve-connector" viewBox="0 0 100 50" preserveAspectRatio="none">
+                    <path d="M 0 25 C 25 -10, 75 60, 100 25" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"></path>
+                </svg>
+                <div class="timeline-pill pill-5">05<br>ODISHA</div>
+            </div>
+
+            <!-- Project 6 (Right) -->
+            <div class="timeline-item right item-6 project-item-anim">
+                <div class="timeline-pill pill-6">06<br>BMW</div>
+                <svg class="curve-connector" viewBox="0 0 100 50" preserveAspectRatio="none">
+                    <path d="M 0 25 C 25 -10, 75 60, 100 25" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"></path>
+                </svg>
+                <div class="content-wrapper">
+                    <div class="project-item">
+                        <div class="cloud-frame">
+                            <div class="cloud-shape">
+                                <div class="cloud-content">🏎️</div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-number">06</div>
+                            <h3 class="project-title">BMW Landing Page</h3>
+                            <p class="project-description">Automotive inspired landing page with responsive layout and smooth CSS animations.</p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Responsive</span>
+                                <span class="tech-tag">CSS</span>
+                            </div>
+                            <a href="https://github.com/DiscoveringRohit/BMW" target="_blank" class="github-link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-end">
+            <a href="https://github.com/DiscoveringRohit" target="_blank" class="btn-more">
+                <span>View My GitHub</span>
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+            </a>
+        </div>
+      </div>
+    </section>
+
+   
+
+    <!-- ═══════════ JOIN ═══════════ -->
+    <section id="join" class="join section">
+      <div class="bg-watermark" aria-hidden="true">JOIN</div>
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="join-card reveal">
+          <div class="section-label">Join Me</div>
+          <h2 class="join-heading">Let's Build <span class="text-highlight">Together</span>.</h2>
+          <p class="join-text">
+            Whether you're a fellow developer looking to collaborate, a startup needing a technical partner, or someone wanting to learn — I'd love to connect. Follow my journey and let's create something incredible.
+          </p>
+          <div class="join-cta">
+            <a href="https://www.instagram.com/discoveringrohit/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Follow on Instagram</a>
+            <a href="https://github.com/DiscoveringRohit" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Star on GitHub</a>
+          </div>
+          <div class="join-stats">
+            <div class="join-stat">
+              <span class="join-stat-number">695+</span>
+              <span class="join-stat-label">Instagram Followers</span>
+            </div>
+            <div class="join-stat-divider"></div>
+            <div class="join-stat">
+              <span class="join-stat-number">9+</span>
+              <span class="join-stat-label">Open Source Projects</span>
+            </div>
+            <div class="join-stat-divider"></div>
+            <div class="join-stat">
+              <span class="join-stat-number">100%</span>
+              <span class="join-stat-label">Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ REVIEWS ═══════════ -->
+    <section id="reviews" class="reviews section">
+      <div class="bg-watermark" aria-hidden="true">TRUST</div>
+      <div class="container">
+        <div class="section-label reveal">Testimonials</div>
+        <h2 class="section-heading reveal">What People <span class="text-highlight">Say</span></h2>
+        <div class="reviews-scroller reveal">
+          <div class="reviews-track">
+            <!-- First Group -->
+            <div class="reviews-group">
+              <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Rohit delivered an exceptional web application for our startup. His attention to detail and ability to translate our vision into code was remarkable. The project was delivered ahead of schedule."</p>
+                <div class="review-author">
+                  <div class="review-avatar">A</div>
+                  <div>
+                    <h4 class="review-name">Amit Sharma</h4>
+                    <span class="review-role">Startup Founder</span>
+                  </div>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Working with Rohit was a fantastic experience. He built our e-commerce platform from scratch with clean code and great performance. Highly recommend for any web development project."</p>
+                <div class="review-author">
+                  <div class="review-avatar">P</div>
+                  <div>
+                    <h4 class="review-name">Priya Verma</h4>
+                    <span class="review-role">Business Owner</span>
+                  </div>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Rohit's Instagram content inspired me to start coding. His tutorials are clear, practical, and actually help you build real projects. An amazing developer and even better teacher."</p>
+                <div class="review-author">
+                  <div class="review-avatar">S</div>
+                  <div>
+                    <h4 class="review-name">Sanjay Patel</h4>
+                    <span class="review-role">Aspiring Developer</span>
+                  </div>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"We hired Rohit for our company's internal dashboard. His understanding of both frontend and backend made the entire process smooth. The result exceeded our expectations completely."</p>
+                <div class="review-author">
+                  <div class="review-avatar">R</div>
+                  <div>
+                    <h4 class="review-name">Ravi Gupta</h4>
+                    <span class="review-role">CTO, TechCorp</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Second Group (Duplicate) for Infinite Scroll -->
+            <div class="reviews-group" aria-hidden="true">
+              <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Rohit delivered an exceptional web application for our startup. His attention to detail and ability to translate our vision into code was remarkable. The project was delivered ahead of schedule."</p>
+                <div class="review-author">
+                  <div class="review-avatar">A</div>
+                  <div>
+                    <h4 class="review-name">Amit Sharma</h4>
+                    <span class="review-role">Startup Founder</span>
+                  </div>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Working with Rohit was a fantastic experience. He built our e-commerce platform from scratch with clean code and great performance. Highly recommend for any web development project."</p>
+                <div class="review-author">
+                  <div class="review-avatar">P</div>
+                  <div>
+                    <h4 class="review-name">Priya Verma</h4>
+                    <span class="review-role">Business Owner</span>
+                  </div>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Rohit's Instagram content inspired me to start coding. His tutorials are clear, practical, and actually help you build real projects. An amazing developer and even better teacher."</p>
+                <div class="review-author">
+                  <div class="review-avatar">S</div>
+                  <div>
+                    <h4 class="review-name">Sanjay Patel</h4>
+                    <span class="review-role">Aspiring Developer</span>
+                  </div>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"We hired Rohit for our company's internal dashboard. His understanding of both frontend and backend made the entire process smooth. The result exceeded our expectations completely."</p>
+                <div class="review-author">
+                  <div class="review-avatar">R</div>
+                  <div>
+                    <h4 class="review-name">Ravi Gupta</h4>
+                    <span class="review-role">CTO, TechCorp</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ INSTAGRAM ═══════════ -->
+    <section id="instagram" class="instagram section">
+      <div class="container">
+        <div class="section-label reveal">Content</div>
+        <h2 class="section-heading reveal">From My <span class="text-highlight">Instagram</span></h2>
+        <p class="section-sub reveal">Dev journeys, tutorials, and behind-the-scenes — follow along on my creative path.</p>
+        <div class="insta-grid">
+          <a href="https://www.instagram.com/reel/DLzjRrIP9Bz/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer" class="insta-card reveal">
+            <div class="insta-placeholder">
+              <img src="rohit_photo1.png" alt="Instagram Post" class="insta-photo" />
+            </div>
+            <div class="insta-overlay">
+              <span class="insta-type">Post</span>
+              <p>Clean Code Tips — Writing Maintainable JavaScript</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/reel/DMkH16jvM-l/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer" class="insta-card reveal">
+            <div class="insta-placeholder">
+              <img src="rohit_photo.png" alt="Instagram Reel" class="insta-photo" />
+            </div>
+            <div class="insta-overlay">
+              <span class="insta-type">Reel</span>
+              <p>Building a Full-Stack App in 60 Seconds</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/discoveringrohit/" target="_blank" rel="noopener noreferrer" class="insta-card reveal">
+            <div class="insta-placeholder">
+              <img src="rohit_photo1.png" alt="Instagram Carousel" class="insta-photo" />
+            </div>
+            <div class="insta-overlay">
+              <span class="insta-type">Carousel</span>
+              <p>My Developer Setup & Productivity Tools</p>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/discoveringrohit/" target="_blank" rel="noopener noreferrer" class="insta-card reveal">
+            <div class="insta-placeholder">
+              <img src="rohit_photo.png" alt="Instagram Reel" class="insta-photo" />
+            </div>
+            <div class="insta-overlay">
+              <span class="insta-type">Reel</span>
+              <p>React vs Next.js — Which Should You Learn?</p>
+            </div>
+          </a>
+        </div>
+        <div class="insta-cta reveal">
+          <a href="https://www.instagram.com/discoveringrohit/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            @discoveringrohit →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT ═══════════ -->
+    <section id="contact" class="contact section">
+      <div class="bg-watermark" aria-hidden="true">CONNECT</div>
+      <div class="container">
+        <div class="section-label reveal">Get in Touch</div>
+        <h2 class="section-heading reveal">Let's Start a <span class="text-highlight">Conversation</span></h2>
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form reveal" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loader" aria-hidden="true"></span>
+            </button>
+            <p class="form-success" id="formSuccess">✓ Message sent! I'll get back to you soon.</p>
+          </form>
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <span class="contact-icon">✉</span>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:1009Rohitkumar@gmail.com">1009Rohitkumar@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon">☎</span>
+              <div>
+                <h4>Phone</h4>
+                <a href="tel:+919556491179">+91 9556491179</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon">📍</span>
+              <div>
+                <h4>Location</h4>
+                <p>India</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon">💼</span>
+              <div>
+                <h4>Status</h4>
+                <p>Available for freelance</p>
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a href="https://github.com/DiscoveringRohit" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/rohit-kumar-604884333/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="https://www.instagram.com/discoveringrohit/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X / Twitter">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo" aria-label="Home">
+          <img src="logo.png" alt="Rohit Kumar" class="logo-img" />
+        </a>
+        <p>Building things that matter.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#whyme">Why Me</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://github.com/DiscoveringRohit" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/rohit-kumar-604884333/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/discoveringrohit/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Rohit Kumar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
